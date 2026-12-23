@@ -1,149 +1,79 @@
-# Automatic Cooling Fan Controller Using BD139 and LM35
+# Pengendali kipas otomatis dengan BD139 dan LM35
 
-## Overview
-This project is a simple automatic cooling fan controller built using a BD139 transistor and an LM35 temperature sensor. The system demonstrates how a transistor can be used as an electronic switch to control a DC fan based on voltage and temperature input.
+Saya merakit dan menguji prototipe ini di papan percobaan untuk memahami cara transistor mengendalikan kipas DC. Sensor LM35 menghasilkan tegangan yang berubah mengikuti suhu. Potensiometer membantu mengatur tegangan kendali.
 
-The project was assembled and tested using a breadboard prototype for learning basic electronics, transistor switching, and sensor integration.
+## Komponen
 
----
-
-# Project Objectives
-
-- Understand transistor switching circuits
-- Learn how LM35 temperature sensors work
-- Control a DC fan using analog electronics
-- Practice breadboard prototyping and troubleshooting
-
----
-
-# Components Used
-
-| Component | Quantity |
+| Komponen | Jumlah |
 |---|---:|
-| BD139 Transistor | 1 |
-| LM35 Temperature Sensor | 1 |
-| DC Fan 12V | 1 |
-| Potentiometer 10kΩ | 1 |
-| 330Ω Resistor | 1 |
-| Breadboard | 1 |
-| Jumper Wires | Several |
-| 12V Adapter | 1 |
+| Transistor BD139 | 1 |
+| Sensor suhu LM35 | 1 |
+| Kipas DC 12 V | 1 |
+| Potensiometer 10 kΩ | 1 |
+| Resistor 330 Ω | 1 |
+| Papan percobaan | 1 |
+| Kabel penghubung | Secukupnya |
+| Adaptor 12 V | 1 |
 
----
+## Cara kerja
 
-# Circuit Concept
+LM35 dan potensiometer memberikan tegangan kendali ke basis BD139. Resistor membatasi arus basis. Saat transistor menghantar, arus mengalir dari kolektor ke emitor sehingga kipas menyala.
 
-The BD139 transistor works as an electronic switch.
-
-- The LM35 sensor and potentiometer provide control voltage to the transistor base.
-- The resistor limits the base current.
-- When the transistor becomes active, current flows from collector to emitter.
-- The DC fan turns on automatically.
-
----
-
-# BD139 Pin Configuration
-
-Front View (Facing the Text)
+### Posisi kaki BD139 dilihat dari sisi bertulisan
 
 ```text
-Emitter   Collector   Base
+Emitor   Kolektor   Basis
    |           |        |
-  Left       Middle   Right
+  Kiri       Tengah   Kanan
 ```
 
----
-
-# Wiring Connections
-
-## Fan Connections
+### Sambungan kipas
 
 ```text
-Fan Positive  -> +12V
-Fan Negative  -> Collector (BD139)
+Positif kipas  -> +12V
+Negatif kipas  -> Kolektor (BD139)
 ```
 
-## Transistor Connections
+### Sambungan transistor
 
 ```text
-Emitter -> Ground (-)
-Collector -> Fan Negative
-Base -> Resistor -> LM35 / Potentiometer
+Emitor -> Ground (-)
+Kolektor -> Negatif kipas
+Basis -> Resistor -> LM35 / Potensiometer
 ```
 
-## Power Supply
+### Catu daya
 
 ```text
-Adapter Positive -> Red Power Rail
-Adapter Negative -> Blue Ground Rail
+Positif adaptor -> Jalur daya merah
+Negatif adaptor -> Jalur negatif biru
 ```
 
----
+## Hasil percobaan
 
-# Features
+![Prototipe pengendali kipas](images/rangkaian.jpeg)
 
-- Simple transistor switching circuit
-- Automatic fan control concept
-- Temperature sensor integration
-- Adjustable control using potentiometer
-- Breadboard prototype implementation
+Pada percobaan ini, transistor berhasil menyalakan kipas. Saya juga menguji pengaruh perubahan tegangan melalui potensiometer dan mempelajari hubungan keluaran LM35 dengan suhu.
 
----
-
-# Project Images
-
-## Breadboard Prototype
-
-![Circuit](images/rangkaian.jpeg)
-
----
-
-# Project Demonstration
-
-The prototype successfully demonstrated:
-- Fan activation using transistor switching
-- Voltage-based control using potentiometer
-- Basic temperature control concept using LM35
-
-Video demonstration available in:
+Lokasi video demonstrasi
 
 ```text
 demo/demo.mp4
 ```
 
-Presentation slides available in:
+Lokasi bahan presentasi
 
 ```text
 docs/presentation.pdf
 ```
 
----
+## Pelajaran dan rencana pengembangan
 
-# Learning Outcomes
+Percobaan ini melatih saya membaca rangkaian analog dan memeriksa sambungan ketika kipas tidak bekerja sesuai harapan. Satu kabel yang salah posisi bisa membuat pemeriksaan berlangsung lama.
 
-Through this project, the following concepts were learned:
+Pengembangan berikutnya mencakup kendali suhu otomatis penuh, pengaturan kecepatan dengan PWM, integrasi Arduino atau ESP32, dan tampilan suhu pada LCD.
 
-- Basic analog electronics
-- Transistor as an electronic switch
-- Breadboard prototyping
-- Sensor integration
-- DC fan control
-- Hardware troubleshooting
-
----
-
-# Future Improvements
-
-Possible future developments:
-- Fully automatic temperature control
-- PWM fan speed control
-- Arduino or ESP32 integration
-- LCD temperature monitoring
-- Smart cooling automation system
-
----
-
-# Repository Structure
+## Struktur repositori
 
 ```text
 Automatic-Fan-Controller/
@@ -160,18 +90,5 @@ Automatic-Fan-Controller/
     └── demo.mp4
 ```
 
----
-
-# Author
-
 **Aldy Putra Manurung**  
-Electrical Engineering Student  
-Institut Teknologi Del
-
----
-
-# Notes
-
-This project was developed for educational purposes in basic electronics and hardware prototyping.
-
-One incorrect jumper wire on a breadboard can destroy several hours of confidence almost instantly. Electrical engineering remains committed to character development through suffering.
+Mahasiswa Teknik Elektro, Institut Teknologi Del
