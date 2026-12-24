@@ -51,44 +51,17 @@ Negatif adaptor -> Jalur negatif biru
 
 ## Hasil percobaan
 
-![Prototipe pengendali kipas](images/rangkaian.jpeg)
+![Prototipe pengendali kipas](rangkaian.jpeg)
 
 Pada percobaan ini, transistor berhasil menyalakan kipas. Saya juga menguji pengaruh perubahan tegangan melalui potensiometer dan mempelajari hubungan keluaran LM35 dengan suhu.
 
-Lokasi video demonstrasi
-
-```text
-demo/demo.mp4
-```
-
-Lokasi bahan presentasi
-
-```text
-docs/presentation.pdf
-```
+[Video demonstrasi](demo.mp4) · [Bahan presentasi](presentation.pdf)
 
 ## Pelajaran dan rencana pengembangan
 
 Percobaan ini melatih saya membaca rangkaian analog dan memeriksa sambungan ketika kipas tidak bekerja sesuai harapan. Satu kabel yang salah posisi bisa membuat pemeriksaan berlangsung lama.
 
 Pengembangan berikutnya mencakup kendali suhu otomatis penuh, pengaturan kecepatan dengan PWM, integrasi Arduino atau ESP32, dan tampilan suhu pada LCD.
-
-## Struktur repositori
-
-```text
-Automatic-Fan-Controller/
-│
-├── README.md
-│
-├── images/
-│   └── rangkaian.jpeg
-│
-├── docs/
-│   └── presentation.pdf
-│
-└── demo/
-    └── demo.mp4
-```
 
 **Aldy Putra Manurung**  
 Mahasiswa Teknik Elektro, Institut Teknologi Del
